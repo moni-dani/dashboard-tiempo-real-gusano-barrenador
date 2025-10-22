@@ -1,0 +1,46 @@
+# Entorno virtual
+venv/
+env/
+ENV/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Credenciales y secretos (¡MUY IMPORTANTE!)
+.streamlit/secrets.toml
+.streamlit/secrets.toml.example
+credentials.json
+*.json
+!requirements.json
+others/
+
+# Datos locales
+*.csv
+*.xlsx
+*.xls
+
+# Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Caché de Streamlit - permitir config.toml pero NO secrets
+# (ya excluido arriba: .streamlit/secrets.toml)
